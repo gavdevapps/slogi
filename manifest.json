@@ -1,0 +1,17 @@
+{
+  "name": "СЛОГИ — читаем по слогам",
+  "short_name": "СЛОГИ",
+  "description": "Детское приложение для обучения чтению по слогам с озвучкой",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#8ED1F2",
+  "theme_color": "#8ED1F2",
+  "lang": "ru",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
